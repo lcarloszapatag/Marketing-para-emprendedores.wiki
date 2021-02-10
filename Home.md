@@ -6,7 +6,7 @@ Crea estrategias de marketing efectivas sin los millones de dólares que gastan 
 
  ## [1. ¿Qué es marketing? ](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/1.-%C2%BF-Que-es-marketing-%3F)
 
- ## [2.Los Clientes](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/Los-Clientes)
+ ## [2.Los Clientes](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/2.-Los-Clientes)
 
  ## [3.El producto](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/3--El-producto)
 
