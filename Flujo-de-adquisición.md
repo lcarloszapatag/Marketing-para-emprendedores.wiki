@@ -39,3 +39,5 @@ Momento de revelación (método Growth Hacking)
   Tarjetas de fidelización
 
   Upselling /Cross selling 
+
+ # 2.  Flujo de compra (punto de vista del comprador)
