@@ -22,3 +22,20 @@ Momento de revelación (método Growth Hacking)
 
 
 ![Screenshot](https://pbs.twimg.com/media/D7lPCkYWwAAv1RI?format=jpg&name=small)
+
+:+1:
+:thumbsup: 4 .Retener (retención / fidelización)
+
+   Buen producto
+
+   Atención al cliente
+
+   Referidos
+
+   Cupones
+
+   Descuentos
+
+  Tarjetas de fidelización
+
+  Upselling /Cross selling 
