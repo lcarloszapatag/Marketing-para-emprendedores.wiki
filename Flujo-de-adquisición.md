@@ -9,6 +9,16 @@
 
 
 :+1:
-:thumbsup:  3. Vender 
+:thumbsup:  3. Vender (monetización / conversión)
+
+Ya puedes ofrecer tu propuesta de valor
+
+Debes determinar si el usuario esta interesado
+
+Puedes filtrar a tus usuarios satisfechos con tus pruebas gratuitas
+
+Momento de revelación (método Growth Hacking)
+
+
 
 ![Screenshot](https://pbs.twimg.com/media/D7lPCkYWwAAv1RI?format=jpg&name=small)
