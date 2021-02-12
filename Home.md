@@ -12,7 +12,7 @@ Crea estrategias de marketing efectivas sin los millones de dólares que gastan 
 
  ## [4.La marca](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/4.-La-marca)
 
- ## [5.Flujo de adquisición.](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/Flujo-de-adquisici%C3%B3n)
+ ## [6.Flujo de adquisición.](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/6-.Flujo-de-adquisici%C3%B3n)
 
  ## [7. Analítica ](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/7.-Analitica)
 
