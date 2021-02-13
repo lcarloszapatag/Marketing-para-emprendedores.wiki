@@ -16,7 +16,7 @@ Crea estrategias de marketing efectivas sin los millones de dólares que gastan 
 
  ## [7. Analítica ](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/7.-Analitica)
 
- ## [8.Estrategía](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/8.Estrateg%C3%ADa)
+ ## [8.Estrategia](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/8.Estrategia)
 
 
 
