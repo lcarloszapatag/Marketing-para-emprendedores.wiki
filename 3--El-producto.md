@@ -2,10 +2,25 @@
  
  :raised_back_of_hand: La mejor estrategia es un buen producto
  
-   :raised_back_of_hand:UN buen producto satisface una necesidad,resuelve un problema o da placer a un cliente.
+   :raised_back_of_hand:UN buen producto satisface una necesidad, resuelve un problema o da placer a un cliente.
    
-   :raised_back_of_hand: ¿Cual es tu propuesta de valor?
+   :raised_back_of_hand: ¿Cuál es tu propuesta de valor?
    
-   ¿Que es el valor?
+   ¿ Que es el valor?
    
-               Algo que beneficia al usuario,que mejora su vida.
+               Algo que beneficia al usuario, que mejora su vida.
+
+Debes alinearte con lo que desea o necesita el cliente.
+
+Además debes dar un valor agregado.
+
+Esto ayuda a que el cliente se decida por ti.
+
+Ejemplos     
+
+
+            Regalos
+            Calidad
+            Estatus
+            Innovación
+            Precio
