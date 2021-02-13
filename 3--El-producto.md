@@ -24,3 +24,13 @@ Ejemplos
             Estatus
             Innovación
             Precio
+
+Diferenciación del producto
+
+           Atención del cliente
+
+           Marca
+
+          Experiencia de usuario.
+
+ Es mas fácil venderle a un nuevo cliente existente que venderle por primera vez a un nuevo client. 
