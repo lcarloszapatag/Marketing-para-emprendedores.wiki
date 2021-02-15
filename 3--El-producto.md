@@ -36,3 +36,7 @@ Diferenciación del producto
  Es mas fácil venderle a un nuevo cliente existente que venderle por primera vez a un nuevo cliente. 
 
 # 2. Sé una vaca púrpura
+
+# 3. El precio
+
+#  4. Business Model Canvas
