@@ -33,4 +33,6 @@ Diferenciación del producto
 
           Experiencia de usuario.
 
- Es mas fácil venderle a un nuevo cliente existente que venderle por primera vez a un nuevo client. 
+ Es mas fácil venderle a un nuevo cliente existente que venderle por primera vez a un nuevo cliente. 
+
+# 2. Sé una vaca púrpura
