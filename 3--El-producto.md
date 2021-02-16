@@ -54,6 +54,11 @@ Diferenciación del producto
 
 * No hagas guerra de precios
 
+  *Tu mismo devalúas el producto
+  *Puedes no llegar a cubrir tus costos operativos
+  *Conviértete en una vaca purpura, en el mejor producto para tus clientes, para que ellos paguen lo que tu pidas, y no tengas que entrar a guerra de 
+   precios
+
 #  4. Business Model Canvas
 
  
