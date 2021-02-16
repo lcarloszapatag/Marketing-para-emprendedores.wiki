@@ -45,6 +45,13 @@ Diferenciación del producto
 
    *  Cuando siente que el precio es mayor al valor, se siente estafado.
 
+*COMUNICA LOS BENEFICIOS PARA RESALTAR EL VALOR DE TU PRODUCTO O SERVICIO
+
+*¿Qué hacer cuando te preguntan el precio?
+ 
+ *Comunica valor antes de dar el precio
+ *Para que el cliente sepa que el valor es más alto que el precio y el precio parezca una ganga
+
 #  4. Business Model Canvas
 
  
