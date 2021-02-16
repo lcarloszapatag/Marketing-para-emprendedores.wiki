@@ -61,7 +61,15 @@ Diferenciación del producto
   * Conviértete en una vaca purpura, en el mejor producto para tus clientes, para que ellos paguen lo que tu pidas, y no tengas que entrar a guerra de 
    precios
 
-*¿Cómo poner un precio?
+* ¿Cómo poner un precio?
+
+  * Tu puedes poner el precio que quieras
+
+  *Porque el precio es psicológico
+
+  * Pero, el cliente también puede decirte que no.
+
+  * Para romper esa barrera debes usar el valor
 
 #  4. Business Model Canvas
 
