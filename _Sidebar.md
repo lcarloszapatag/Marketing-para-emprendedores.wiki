@@ -1,4 +1,4 @@
-Notas del Curso Marketing para emprendedores[Marketing para emprendedores](https://ed.team/cursos/marketing) .
+Notas del Curso [Marketing para emprendedores](https://ed.team/cursos/marketing) .
 Crea estrategias de marketing efectivas sin los millones de dólares que gastan las grandes empresas.
 
  ## [1. ¿Qué es marketing? ](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/1.-%C2%BF-Que-es-marketing-%3F)
