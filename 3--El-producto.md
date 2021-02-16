@@ -61,6 +61,8 @@ Diferenciación del producto
   * Conviértete en una vaca purpura, en el mejor producto para tus clientes, para que ellos paguen lo que tu pidas, y no tengas que entrar a guerra de 
    precios
 
+*¿Cómo poner un precio?
+
 #  4. Business Model Canvas
 
  
