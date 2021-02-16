@@ -41,4 +41,4 @@ Diferenciación del producto
 
 #  4. Business Model Canvas
 
-   ![Screenshot](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fe2e3d267-063c-433d-84c8-835b32f685eb%2FUntitled.png?table=block&id=7b436fb6-f2bb-4376-a023-736263e18f73&width=3840&userId=5294a587-7b76-4ca9-9977-fe190b6d8c93&cache=v2)
+ 
