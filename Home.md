@@ -1,8 +1,8 @@
 # Welcome to the Marketing-para-emprendedores wiki!
 
-# Marketing para emprendedores
+## Marketing para emprendedores
 
-## Crea estrategias de marketing efectivas sin los millones de dólares que gastan las grandes empresas.
+### Crea estrategias de marketing efectivas sin los millones de dólares que gastan las grandes empresas.
 
 ![Screenshot](https://edteam-media.s3.amazonaws.com/courses/big/427ef383-8ee8-4efb-9dff-cca05bf8dafa.png)
 
