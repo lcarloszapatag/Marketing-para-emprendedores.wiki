@@ -52,6 +52,8 @@ Diferenciación del producto
   * Comunica valor antes de dar el precio
   * Para que el cliente sepa que el valor es más alto que el precio y el precio parezca una ganga
 
+* No hagas guerra de precios
+
 #  4. Business Model Canvas
 
  
