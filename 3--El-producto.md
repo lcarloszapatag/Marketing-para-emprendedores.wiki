@@ -38,6 +38,8 @@ Diferenciación del producto
 # 2. Sé una vaca púrpura
 
 # 3. El precio
+   *Precio vs Valor
+     *Precio es lo que el cliente paga. Valor es lo que el cliente obtiene.
 
 #  4. Business Model Canvas
 
