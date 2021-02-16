@@ -41,7 +41,9 @@ Diferenciación del producto
    
 *  Precio vs Valor
  
-  *  Precio es lo que el cliente paga. Valor es lo que el cliente obtiene.
+   *  Precio es lo que el cliente paga. Valor es lo que el cliente obtiene.
+
+   *Cuando siente que el precio es mayor al valor, se siente estafado.
 
 #  4. Business Model Canvas
 
