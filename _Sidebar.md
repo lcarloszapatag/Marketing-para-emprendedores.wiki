@@ -17,5 +17,7 @@ Crea estrategias de marketing efectivas sin los millones de dólares que gastan 
 
  ## [8.Estrategia](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/8.Estrategia)
 
+ ## [9.Cinco libros que todo emprendedor debe leer](https://github.com/lcarloszapatag/Marketing-para-emprendedores/wiki/9.-Cinco-Libros-que-todo-emprendedor-debe-leer)
+
 
 
